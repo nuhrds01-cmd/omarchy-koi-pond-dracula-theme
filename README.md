@@ -14,7 +14,7 @@ omarchy theme install https://github.com/nuhrds01-cmd/omarchy-koi-pond-dracula-t
 
 Or open the Omarchy menu with `Super + Space`, choose **Install > Style > Theme**, and paste that URL. It appears in the theme list as **koi-pond-dracula**.
 
-`Super + Ctrl + T` opens the theme switcher. `Super + Ctrl + W` cycles wallpapers. This theme ships one, the pond, so applying the theme selects it.
+`Super + Ctrl + T` opens the theme switcher. `Super + Ctrl + W` cycles wallpapers. Applying the theme selects the animated pond. Four other moments of the same water are stills you can switch to.
 
 ## The pond
 
@@ -22,7 +22,9 @@ Or open the Omarchy menu with `Super + Space`, choose **Install > Style > Theme*
 
 The wallpaper is the theme's own artwork: a 2560×1440 still of the pond, and a silent loop of the same picture. Four koi keep a circuit of the pond: kohaku, sanke, showa, and utsuri. Three larger koi cross the frame. Rose and violet lilies, stones, ripples, and small sparks sit in the water, with a purple glow in one corner and a blue glow in the other.
 
-The original laps take a few minutes and never land on the same beat, so a straight recording cannot repeat. Here each lap is 48 seconds. The still is the loop's first frame, the end of the loop leads back into it, and Omarchy plays that loop in the still's place. The lock screen, and the desktop on battery or with animations off, show the still.
+The original laps take a few minutes and never land on the same beat, so a straight recording cannot repeat. Here each lap is 48 seconds. The still is the loop's first frame, the end of the loop leads back into it, and Omarchy plays that loop in the still's place. That pair is `1-koi-pond`, and it is the one the theme applies. The lock screen, and the desktop on battery or with animations off, show that still.
+
+Four more stills are other moments from the same lap, with no loop of their own: `2-open-water` (the fish along the top), `3-crossing` (two large koi through the middle), `4-lower-pond` (the school toward the violet lily), and `5-rising` (a koi climbing on the left).
 
 `preview.png` is the picture in the theme switcher: one frame of this wallpaper.
 
