@@ -20,9 +20,9 @@ Or open the Omarchy menu with `Super + Space`, choose **Install > Style > Theme*
 
 ![Full-bleed wallpaper of the pixel koi pond](promo/wallpaper.png)
 
-The wallpaper is the theme's own artwork, rendered as a silent 2560×1440 video. Four koi keep a circuit of the pond: kohaku, sanke, showa, and utsuri. Three larger koi cross the frame. Rose and violet lilies, stones, ripples, and small sparks sit in the water, with a purple glow in one corner and a blue glow in the other.
+The wallpaper is the theme's own artwork: a 2560×1440 still of the pond, and a silent loop of the same picture. Four koi keep a circuit of the pond: kohaku, sanke, showa, and utsuri. Three larger koi cross the frame. Rose and violet lilies, stones, ripples, and small sparks sit in the water, with a purple glow in one corner and a blue glow in the other.
 
-The original laps take a few minutes and never land on the same beat, so a straight recording cannot repeat. Here each lap is 48 seconds, the end of the video is the start, and Omarchy plays it muted and looped. The lock screen uses a still from the same pond.
+The original laps take a few minutes and never land on the same beat, so a straight recording cannot repeat. Here each lap is 48 seconds. The still is the loop's first frame, the end of the loop leads back into it, and Omarchy plays that loop in the still's place. The lock screen, and the desktop on battery or with animations off, show the still.
 
 `preview.png` is the picture in the theme switcher: one frame of this wallpaper.
 
