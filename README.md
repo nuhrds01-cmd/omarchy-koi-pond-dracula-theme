@@ -1,6 +1,6 @@
 # Koi Pond · Dracula
 
-A moonlit pixel pond for the Omarchy desktop, painted in Dracula.
+A moonlit pixel pond for the Omarchy desktop, painted in Dracula. Omarchy theme by [Stephen Castel](https://github.com/nuhrds01-cmd).
 
 Koi circle the water, lilies drift, and the bar, terminal, and window edges use the same charcoal, purple, and cyan. The wallpaper is that pond, looping. The palette is [Dracula](https://draculatheme.com).
 
@@ -84,8 +84,9 @@ The pictures above are rendered from frames of the wallpaper and these colors, s
 
 ## Credits
 
+- Omarchy theme: [Stephen Castel](https://github.com/nuhrds01-cmd)
 - Pond artwork: Koi Pond by Dwite, MIT
 - Dracula recolor: Koi Pond · Dracula by alexregii
 - Palette: [Dracula Theme](https://draculatheme.com) by Zeno Rocha, MIT
 
-[NOTICE](NOTICE) has the upstream license text. [LICENSE](LICENSE) covers the Omarchy packaging.
+[NOTICE](NOTICE) has the upstream license text. [LICENSE](LICENSE) is the packaging copyright, held by Stephen Castel.
